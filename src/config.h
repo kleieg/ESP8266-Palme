@@ -1,7 +1,7 @@
 // set hostname used for MQTT tag and WiFi
-#define HOSTNAME "ESP-Palme"
+#define HOSTNAME "ESP-Kaktus"
 #define MQTT_BROKER "sym_mqtt"
-#define VERSION "v 1.1.0"
+#define VERSION "v 2.0.0"
 
 #define MQTT_INTERVAL 120000
 #define RECONNECT_INTERVAL 5000

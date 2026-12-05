@@ -11,7 +11,7 @@
 #include <ESPAsyncWebServer.h>
 #include "LittleFS.h"
 #include <Arduino_JSON.h>
-#include <AsyncElegantOTA.h>
+#include <ElegantOTA.h>
 #include <NTPClient.h>
 #include <WiFiUdp.h>
 
@@ -171,6 +171,7 @@ void onEvent(AsyncWebSocket *Asynserver, AsyncWebSocketClient *client, AwsEventT
     break;
   case WS_EVT_PONG:
   case WS_EVT_ERROR:
+  case WS_EVT_PING:
     break;
   }
 }
@@ -285,7 +286,7 @@ void setup()
 
   // Start ElegantOTA
   LOG_PRINTLN("start Elegant OTA");
-  AsyncElegantOTA.begin(&Asynserver);
+  ElegantOTA.begin(&Asynserver);
 
   // Start server
   LOG_PRINTLN("start server");
