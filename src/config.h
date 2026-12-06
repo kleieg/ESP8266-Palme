@@ -1,5 +1,5 @@
 // set hostname used for MQTT tag and WiFi
-#define HOSTNAME "ESP-Kaktus"
+#define HOSTNAME "ESP-LED"
 #define MQTT_BROKER "sym_mqtt"
 #define VERSION "v 2.0.0"
 

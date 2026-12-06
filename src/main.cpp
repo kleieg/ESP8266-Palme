@@ -298,6 +298,7 @@ void setup()
 void loop()
 {
   ws.cleanupClients();
+  ElegantOTA.loop();
 
   // update UPCtime
   timeClient.update();
